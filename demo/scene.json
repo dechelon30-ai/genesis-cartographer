@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "title": "Courtyard reading pavilion",
+  "units": "m",
+  "bounds": {"width": 8, "depth": 6, "height": 3.5},
+  "camera": {"position": [10, 7, 11], "target": [0, 1.1, 0], "fov_degrees": 44},
+  "materials": {
+    "stone": {"color": "#c7bca9", "pattern": "stone", "roughness": 0.88},
+    "wood": {"color": "#b78753", "pattern": "wood", "roughness": 0.65},
+    "metal": {"color": "#34434a", "pattern": "plain", "roughness": 0.38},
+    "glass": {"color": "#95c5d0", "pattern": "plain", "roughness": 0.2, "opacity": 0.38},
+    "garden": {"color": "#879762", "pattern": "stone", "roughness": 0.95}
+  },
+  "objects": [
+    {"id":"plaza","label":"Stone plaza","type":"box","position":[0,-0.12,0],"size":[8,0.24,6],"material":"stone","structural":true},
+    {"id":"back","label":"Rear stone wall","type":"box","position":[0,1.5,-2.5],"size":[6,3,0.25],"material":"stone","structural":true},
+    {"id":"left","label":"Left stone return","type":"box","position":[-2.9,1.5,-1.2],"size":[0.25,3,2.6],"material":"stone","structural":true},
+    {"id":"roof","label":"Roof slab","type":"box","position":[0,3.15,-0.8],"size":[6.3,0.3,3.9],"material":"wood","structural":true},
+    {"id":"post-a","label":"Front post A","type":"box","position":[-2.8,1.5,1],"size":[0.18,3,0.18],"material":"metal","structural":true},
+    {"id":"post-b","label":"Front post B","type":"box","position":[2.8,1.5,1],"size":[0.18,3,0.18],"material":"metal","structural":true},
+    {"id":"glazing","label":"Right glazed screen","type":"box","position":[2.9,1.45,-1.2],"size":[0.08,2.8,2.4],"material":"glass","structural":true},
+    {"id":"bench-seat","label":"Bench seat","type":"box","position":[-0.8,0.52,-1.9],"size":[2.9,0.15,0.55],"material":"wood","structural":false},
+    {"id":"bench-leg-a","label":"Bench leg A","type":"box","position":[-2,0.22,-1.9],"size":[0.15,0.44,0.42],"material":"metal","structural":false},
+    {"id":"bench-leg-b","label":"Bench leg B","type":"box","position":[0.4,0.22,-1.9],"size":[0.15,0.44,0.42],"material":"metal","structural":false},
+    {"id":"planter","label":"Planter","type":"box","position":[2.3,0.32,2.1],"size":[1.25,0.64,0.8],"material":"stone","structural":false},
+    {"id":"plant","label":"Plant mass","type":"sphere","position":[2.3,1.02,2.1],"size":[0.92,0.85,0.65],"material":"garden","structural":false}
+  ],
+  "unknowns": ["Synthetic geometry is authored; real single-view depth and occluded construction would remain uncertain."],
+  "provenance": "Original synthetic demonstration with known dimensions, not inferred from a photograph."
+}

@@ -1,0 +1,199 @@
+{
+  "schema": 1,
+  "units": "m",
+  "image_size": [
+    800,
+    600
+  ],
+  "camera": {
+    "position": [
+      10,
+      7,
+      11
+    ],
+    "target": [
+      0,
+      1.1,
+      0
+    ],
+    "fov_degrees": 44
+  },
+  "scale": {
+    "status": "known_synthetic",
+    "meters": 8,
+    "anchor": "authored plaza width",
+    "evidence_id": "scene"
+  },
+  "evidence": {
+    "scene": {
+      "path": "demo/scene.json",
+      "sha256": "700127b922c30a1874977174560c6990460f3c56459f1fb19c74eec3e4d8aa54"
+    },
+    "reference": {
+      "path": "demo/reference.svg",
+      "sha256": "9285cdb34fd2200092ea0ead281f2567314c3ffcf502be2d10946556887e9f49"
+    }
+  },
+  "landmarks": [
+    {
+      "id": "A",
+      "role": "fit",
+      "type": "point",
+      "world": [
+        -3,
+        0,
+        -2.5
+      ],
+      "observed": [
+        380.01584,
+        284.98289
+      ],
+      "moving": false,
+      "evidence_id": "reference"
+    },
+    {
+      "id": "B",
+      "role": "fit",
+      "type": "point",
+      "world": [
+        2.8,
+        3,
+        1
+      ],
+      "observed": [
+        480.8192,
+        253.89069
+      ],
+      "moving": false,
+      "evidence_id": "reference"
+    },
+    {
+      "id": "C",
+      "role": "fit",
+      "type": "line",
+      "world": [
+        [
+          -2.8,
+          0,
+          1
+        ],
+        [
+          -2.8,
+          3,
+          1
+        ]
+      ],
+      "observed": [
+        [
+          283.30196,
+          325.53717
+        ],
+        [
+          275.40611,
+          200.67738
+        ]
+      ],
+      "moving": false,
+      "evidence_id": "reference"
+    },
+    {
+      "id": "D",
+      "role": "holdout",
+      "type": "point",
+      "world": [
+        3,
+        3.15,
+        -0.8
+      ],
+      "observed": [
+        547.19697,
+        226.38092
+      ],
+      "moving": false,
+      "evidence_id": "reference"
+    },
+    {
+      "id": "E",
+      "role": "holdout",
+      "type": "point",
+      "world": [
+        2.3,
+        0.64,
+        2.1
+      ],
+      "observed": [
+        416.17109,
+        387.85712
+      ],
+      "moving": false,
+      "evidence_id": "reference"
+    },
+    {
+      "id": "F",
+      "role": "holdout",
+      "type": "line",
+      "world": [
+        [
+          -3,
+          3,
+          -2.5
+        ],
+        [
+          3,
+          3,
+          -2.5
+        ]
+      ],
+      "observed": [
+        [
+          378.84497,
+          174.48592
+        ],
+        [
+          591.38484,
+          216.41341
+        ]
+      ],
+      "moving": false,
+      "evidence_id": "reference"
+    },
+    {
+      "id": "movable-decoration",
+      "role": "excluded",
+      "moving": true,
+      "exclusion_reason": "Synthetic furniture/props not used as camera anchors."
+    }
+  ],
+  "thresholds_px": {
+    "fit": {
+      "rms": 0.1,
+      "max": 0.2
+    },
+    "holdout": {
+      "rms": 0.1,
+      "max": 0.2
+    }
+  },
+  "qa": {
+    "silhouette": {
+      "status": "unknown",
+      "scope": "Human/actual browser verification not performed; demo authored geometry only."
+    },
+    "depth_uncertainty": {
+      "status": "unknown",
+      "scope": "Human/actual browser verification not performed; demo authored geometry only."
+    },
+    "geometry": {
+      "status": "unknown",
+      "scope": "Human/actual browser verification not performed; demo authored geometry only."
+    },
+    "materials": {
+      "status": "unknown",
+      "scope": "Human/actual browser verification not performed; demo authored geometry only."
+    },
+    "editable_scene": {
+      "status": "unknown",
+      "scope": "Human/actual browser verification not performed; demo authored geometry only."
+    }
+  }
+}
